@@ -1,0 +1,37 @@
+git config --global user.name ""
+git config --global user.email ""
+git init : thông báo s? git cho folfer này, ch? làm 1 l?n cho m?i d? án
+
+git remote add origin duong_dan_den_repo_git : k?t n?i folder hi?n t?i v?i repo trên git
+VD: git remote add origin https://github.com/hothiphuongnga/bc96_git.git
+
+git remote -v : ki?m tra l?i thông tin 
+
+
+-- ??y code lên github
+
+git add .
+
+git commit -m "noidung commit"
+
+
+git push
+    ? l?n push 
+    git push -u origin main/master
+
+    l?n bình th??ng (not first)
+    git push
+
+
+
+file màu xanh        file m?i t?o 
+xanh d??ng: file có thay ??i
+
+
+
+u: untracked
+m: 
+a
+d: delete
+r: rename
+c: conflict

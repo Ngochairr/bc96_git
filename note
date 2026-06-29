@@ -1,14 +1,14 @@
 git config --global user.name ""
 git config --global user.email ""
-git init : thông báo s? git cho folfer này, ch? làm 1 l?n cho m?i d? án
+git init : thï¿½ng bï¿½o s? git cho folfer nï¿½y, ch? lï¿½m 1 l?n cho m?i d? ï¿½n
 
-git remote add origin duong_dan_den_repo_git : k?t n?i folder hi?n t?i v?i repo trên git
+git remote add origin duong_dan_den_repo_git : k?t n?i folder hi?n t?i v?i repo trï¿½n git
 VD: git remote add origin https://github.com/hothiphuongnga/bc96_git.git
 
-git remote -v : ki?m tra l?i thông tin 
+git remote -v : ki?m tra l?i thï¿½ng tin 
 
 
--- ??y code lên github
+-- ??y code lï¿½n github
 
 git add .
 
@@ -19,13 +19,13 @@ git push
     ? l?n push 
     git push -u origin main/master
 
-    l?n bình th??ng (not first)
+    l?n bï¿½nh th??ng (not first)
     git push
 
 
 
-file màu xanh        file m?i t?o 
-xanh d??ng: file có thay ??i
+file mï¿½u xanh        file m?i t?o 
+xanh d??ng: file cï¿½ thay ??i
 
 
 
@@ -35,3 +35,6 @@ a
 d: delete
 r: rename
 c: conflict
+
+
+grrr
